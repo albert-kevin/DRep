@@ -576,3 +576,8 @@ I vote NO on "PFMS: Bringing Government Scale Adoption to Cardano by Trivolve Te
 **InfoAction**<br>
 **Rationale for voting ABSTAIN on "State of the Cardano Developer Ecosystem - 2026 Survey"**<br>
 I vote ABSTAIN on "State of the Cardano Developer Ecosystem - 2026 Survey" because it does not ask DReps to approve spending, change policy, or make an on-chain decision. The survey can help reveal developer needs and improve future funding choices, but its results should be read as open, self-selected data rather than a representative vote. Abstaining follows the proposal's own guidance while keeping a clear record that I support evidence-based developer feedback.
+
+**gov_action18q2lm853dj8aavxlme2ksc85vq9amxqlzxnkkzlmdvcwm7d9a9rsq0uj9yz**<br>
+**TreasuryWithdrawals**<br>
+**Rationale for voting NO on "Cardano Global Events 2027: Treasury Withdrawal of 24,995,775 ada"**<br>
+I vote NO on "Cardano Global Events 2027: Treasury Withdrawal of 24,995,775 ada". I welcome the Cardano Foundation's efforts to give builders a platform and make Cardano more visible. But with ADA trading this low in a bear market, spending nearly 25 million ADA on a year of events is a luxury the treasury cannot afford. The cost is clear, but the proposal does not show that the likely gains in lasting adoption justify it. This is not a vote against events in principle; if the Foundation considers these events strategically important now, it should fund them from its own budget.
