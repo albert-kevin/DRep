@@ -581,3 +581,8 @@ I vote ABSTAIN on "State of the Cardano Developer Ecosystem - 2026 Survey" becau
 **TreasuryWithdrawals**<br>
 **Rationale for voting NO on "Cardano Global Events 2027: Treasury Withdrawal of 24,995,775 ada"**<br>
 I vote NO on "Cardano Global Events 2027: Treasury Withdrawal of 24,995,775 ada". I welcome the Cardano Foundation's efforts to give builders a platform and make Cardano more visible. But with ADA trading this low in a bear market, spending nearly 25 million ADA on a year of events is a luxury the treasury cannot afford. The cost is clear, but the proposal does not show that the likely gains in lasting adoption justify it. This is not a vote against events in principle; if the Foundation considers these events strategically important now, it should fund them from its own budget.
+
+**gov_action1ddqf0puqav2lg3uxx2dnnj287hlnw93yvnkyj37ul764myfe4hrsq7exfux**<br>
+**TreasuryWithdrawals**<br>
+**Rationale for voting YES on "Mesh SDK Maintenance 2026: the first year of yearly funding"**<br>
+I vote YES on "Mesh SDK Maintenance 2026: the first year of yearly funding" because Mesh took on the risk of doing the work before Treasury funding was secured and delivered open-source maintenance that Cardano developers already rely on. I support this one-time payment of 600,000 ADA as the full budget, with no exchange-rate top-up or automatic renewal. The lack of a budget for an independent audit remains a concern for the Constitutional Committee to assess. I expect Mesh to disclose which work Intersect already funds so the same work is not paid for twice.
