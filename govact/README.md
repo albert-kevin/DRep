@@ -586,3 +586,8 @@ I vote NO on "Cardano Global Events 2027: Treasury Withdrawal of 24,995,775 ada"
 **TreasuryWithdrawals**<br>
 **Rationale for voting YES on "Mesh SDK Maintenance 2026: the first year of yearly funding"**<br>
 I vote YES on "Mesh SDK Maintenance 2026: the first year of yearly funding" because Mesh took on the risk of doing the work before Treasury funding was secured and delivered open-source maintenance that Cardano developers already rely on. I support this one-time payment of 600,000 ADA as the full budget, with no exchange-rate top-up or automatic renewal. The lack of a budget for an independent audit remains a concern for the Constitutional Committee to assess. I expect Mesh to disclose which work Intersect already funds so the same work is not paid for twice.
+
+**gov_action1kqzhzfzw6fmmxm9p3fdehllmslsf36qrvqx3n8483pw0crgl0umsq4zkrnt**<br>
+**TreasuryWithdrawals**<br>
+**Rationale for voting NO on "Republic Integration: Wallet & Token Management"**<br>
+I vote NO on "Republic Integration: Wallet & Token Management". I welcome Republic adding Cardano to its regulated investment platform, but a company expanding its own commercial product should fund that integration itself. The proposal asks the Treasury for 3,120,000 ADA without a committed issuer or a payment milestone tied to actual use on Cardano. With ADA trading this low, I would reserve Treasury funds for proposals that show a clearer public benefit.
