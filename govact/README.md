@@ -591,3 +591,8 @@ I vote YES on "Mesh SDK Maintenance 2026: the first year of yearly funding" beca
 **TreasuryWithdrawals**<br>
 **Rationale for voting NO on "Republic Integration: Wallet & Token Management"**<br>
 I vote NO on "Republic Integration: Wallet & Token Management". I welcome Republic adding Cardano to its regulated investment platform, but a company expanding its own commercial product should fund that integration itself. The proposal asks the Treasury for 3,120,000 ADA without a committed issuer or a payment milestone tied to actual use on Cardano. With ADA trading this low, I would reserve Treasury funds for proposals that show a clearer public benefit.
+
+**gov_action1pkdqx3znue3fhmys936p23ftm4j5yhglkvcedk76r5nt9zl6092sqvsveqr**<br>
+**TreasuryWithdrawals**<br>
+**Rationale for voting NO on "Mithril Protocol continuous development and maintenance"**<br>
+I vote NO on "Mithril Protocol continuous development and maintenance". Mithril helps operators restore Cardano nodes faster, and retaining the expertise behind it matters. But this package costs about 22% more per month in ADA than the previous grant and does not show who would use the new signer library and setup tools. I would consider a separate, time-limited request for essential maintenance and hosting at or below the previous monthly ADA rate. That request should show what it costs to keep Mithril running and who will take responsibility for it over the long term.
