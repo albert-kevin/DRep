@@ -596,3 +596,8 @@ I vote NO on "Republic Integration: Wallet & Token Management". I welcome Republ
 **TreasuryWithdrawals**<br>
 **Rationale for voting NO on "Mithril Protocol continuous development and maintenance"**<br>
 I vote NO on "Mithril Protocol continuous development and maintenance". Mithril helps operators restore Cardano nodes faster, and retaining the expertise behind it matters. But this package costs about 22% more per month in ADA than the previous grant and does not show who would use the new signer library and setup tools. I would consider a separate, time-limited request for essential maintenance and hosting at or below the previous monthly ADA rate. That request should show what it costs to keep Mithril running and who will take responsibility for it over the long term.
+
+**gov_action1udcsf62atz6elc3fl0a3gvtdzh62z7ztfkt0387aawg3lq02kyvsq694cc5**<br>
+**InfoAction**<br>
+**Rationale for voting NO on "2027 Net Change Limit (NCL) and Domain Spending Allocations"**<br>
+I vote NO on "2027 Net Change Limit (NCL) and Domain Spending Allocations". I support dividing treasury spending into clear categories, but the proposed 520 million ADA ceiling is more than twice the proposal's own estimate of annual inflows. A spending ceiling is not a target, but I prefer to set it based on expected inflows and draw down reserves only when concrete, costed plans justify it. I would support a revised proposal that keeps the categories and shows how the spending figures were calculated.
