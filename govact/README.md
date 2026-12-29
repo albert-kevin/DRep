@@ -608,3 +608,10 @@ I vote NO on "2027 Net Change Limit (NCL) and Domain Spending Allocations". I su
 I vote YES on the revised Mithril proposal for Q1 2027. As Cardano's blockchain grows, verified snapshots help operators start and restore nodes faster. I voted NO on the original request.
 Teragone has since narrowed the scope and brought the monthly cost close to the previous contract. Keeping the service running and retaining the team's expertise justify 1,917,224 ADA for this
 quarter only. Before supporting further funding, I expect a public breakdown of actual staffing and hosting costs, usage figures and a long-term funding plan.
+
+**gov_action1ugpmu8760gh6rzvugdf4kk6ae34ylgtge4esrxac9a0rrxhfze2sq9a46cv**<br>
+**NewConstitution**<br>
+**Rationale for voting YES on "Update the Constitution and Guardrails Script for Dijkstra Era Parameters"**<br>
+I vote YES on "Update the Constitution and Guardrails Script for Dijkstra Era Parameters". I want the Cardano community to be able to adjust Leios capacity as we learn how the network performs
+under real traffic. This amendment sets the limits for those decisions without changing any parameter values today. We can then vote on each proposed adjustment based on measured performance
+rather than be locked into the initial settings.
