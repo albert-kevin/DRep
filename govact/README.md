@@ -601,3 +601,10 @@ I vote NO on "Mithril Protocol continuous development and maintenance". Mithril 
 **InfoAction**<br>
 **Rationale for voting NO on "2027 Net Change Limit (NCL) and Domain Spending Allocations"**<br>
 I vote NO on "2027 Net Change Limit (NCL) and Domain Spending Allocations". I support dividing treasury spending into clear categories, but the proposed 520 million ADA ceiling is more than twice the proposal's own estimate of annual inflows. A spending ceiling is not a target, but I prefer to set it based on expected inflows and draw down reserves only when concrete, costed plans justify it. I would support a revised proposal that keeps the categories and shows how the spending figures were calculated.
+
+**gov_action1x7fdwl580t7elpy9razxtpz289g62ka42q5uhjd5z5rmnyvcdnksqeywc8p**<br>
+**TreasuryWithdrawals**<br>
+**Rationale for voting YES on "REVISED PROPOSAL: Withdraw ₳1,917,224 for Mithril maintenance for Q1 2027."**<br>
+I vote YES on the revised Mithril proposal for Q1 2027. As Cardano's blockchain grows, verified snapshots help operators start and restore nodes faster. I voted NO on the original request.
+Teragone has since narrowed the scope and brought the monthly cost close to the previous contract. Keeping the service running and retaining the team's expertise justify 1,917,224 ADA for this
+quarter only. Before supporting further funding, I expect a public breakdown of actual staffing and hosting costs, usage figures and a long-term funding plan.
